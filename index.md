@@ -40,4 +40,4 @@ For questions regarding this privacy policy, please contact:
 
 Sergio Workshop
 
-Email: [YOUR CONTACT EMAIL]
+Email: sergio.workshop.liable900@slmail.me
